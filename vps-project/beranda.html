@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SuaraPercik - Portal Pengaduan Online</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">Suara<span>Percik</span></div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="beranda.html">Beranda</a></li>
+                <li><a href="">About</a></li>
+                <li><a href="">Contact</a></li>
+                <li><a href="" class="btn-primary">Lapor Sekarang</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero" id="home">
+
+<video autoplay muted loop playsinline class="hero-video">
+        <source src="bg biruu.mp4" type="video/mp4">
+        
+    </video>
+    
+    <div class="overlay"></div>
+
+        <div class="container">
+            <div class="hero-text">
+                <h1>Sampaikan Keluhan Anda, Bangun Perubahan.</h1>
+                <p>Layanan aspirasi dan pengaduan daring untuk pelayanan publik yang lebih baik.</p>
+                <div class="hero-stats">
+                    <div class="stat"><strong>100+</strong> Laporan Selesai</div>
+                    <div class="stat"><strong>24/7</strong> Layanan Aktif</div>
+                </div>
+            </div>
+            
+            <div class="form-container" id="lapor">
+                <div class="form-header">
+                    <button class="tab-btn active" data-target="pengaduan">Pengaduan</button>
+                    <button class="tab-btn" data-target="aspirasi">Aspirasi</button>
+                </div>
+                <form id="complaintForm">
+                    <div class="input-group">
+                        <label>Judul Laporan</label>
+                        <input type="text" id="judul" placeholder="Ketik judul laporan Anda..." required>
+                    </div>
+                    <div class="input-group">
+                        <label>Isi Laporan</label>
+                        <textarea id="isi" rows="4" placeholder="Ceritakan detail kejadian..." required></textarea>
+                    </div>
+                    <div class="input-row">
+                        <div class="input-group">
+                            <label>Kategori</label>
+                            <select id="kategori">
+                                <option value="Infrastruktur">Infrastruktur</option>
+                                <option value="Kesehatan">Kesehatan</option>
+                                <option value="Pendidikan">Pendidikan</option>
+                                <option value="Keamanan">Keamanan</option>
+                            </select>
+                        </div>
+                        <div class="input-group">
+                            <label>Lampiran</label>
+                            <input type="file" id="file" class="file-input">
+                        </div>
+                    </div>
+                    <button type="submit" class="btn-submit">Kirim Laporan</button>
+                </form>
+            </div>
+        </div>
+    </header>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
